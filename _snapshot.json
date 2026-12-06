@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:59:56.977Z",
+  "updatedAt": "2026-12-06T11:58:00.851Z",
   "source": "feed",
   "prices": {
     "re-requiem": {
@@ -36,7 +36,7 @@
             "price": 455,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 2508,
+            "sales": 2518,
             "refunds": 0
           },
           {
@@ -44,7 +44,7 @@
             "price": 459,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 6299,
+            "sales": 6320,
             "refunds": 0
           },
           {
@@ -52,7 +52,7 @@
             "price": 498,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 1183,
+            "sales": 1185,
             "refunds": 0
           },
           {
@@ -60,7 +60,7 @@
             "price": 499,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 7900,
+            "sales": 7907,
             "refunds": 0
           }
         ]
@@ -84,7 +84,7 @@
             "price": 685,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 2508,
+            "sales": 2518,
             "refunds": 0
           },
           {
@@ -92,7 +92,7 @@
             "price": 689,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 6299,
+            "sales": 6320,
             "refunds": 0
           },
           {
@@ -100,7 +100,7 @@
             "price": 789,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 7900,
+            "sales": 7907,
             "refunds": 0
           }
         ]
