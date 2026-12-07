@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:58:00.851Z",
+  "updatedAt": "2026-12-07T13:31:30.608Z",
   "source": "feed",
   "prices": {
     "re-requiem": {
@@ -26,25 +26,25 @@
         "currency": "RUB"
       },
       "plati": {
-        "price": 455,
+        "price": 459,
         "oldPrice": null,
         "base": "rrp",
         "currency": "RUB",
         "lots": [
           {
-            "id": 4424828,
-            "price": 455,
-            "oldPrice": null,
-            "delivery": "key",
-            "sales": 2518,
-            "refunds": 0
-          },
-          {
             "id": 5606433,
             "price": 459,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 6320,
+            "sales": 6347,
+            "refunds": 0
+          },
+          {
+            "id": 4424828,
+            "price": 485,
+            "oldPrice": null,
+            "delivery": "key",
+            "sales": 2526,
             "refunds": 0
           },
           {
@@ -60,7 +60,7 @@
             "price": 499,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 7907,
+            "sales": 7921,
             "refunds": 0
           }
         ]
@@ -74,25 +74,17 @@
         "currency": "RUB"
       },
       "plati": {
-        "price": 685,
+        "price": 689,
         "oldPrice": null,
         "base": "rrp",
         "currency": "RUB",
         "lots": [
           {
-            "id": 4424828,
-            "price": 685,
-            "oldPrice": null,
-            "delivery": "key",
-            "sales": 2518,
-            "refunds": 0
-          },
-          {
             "id": 5606433,
             "price": 689,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 6320,
+            "sales": 6347,
             "refunds": 0
           },
           {
@@ -100,7 +92,7 @@
             "price": 789,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 7907,
+            "sales": 7921,
             "refunds": 0
           }
         ]
