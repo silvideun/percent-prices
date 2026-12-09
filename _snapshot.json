@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:29:41.489Z",
+  "updatedAt": "2026-12-09T16:48:18.186Z",
   "source": "feed",
   "prices": {
     "re-requiem": {
@@ -36,7 +36,7 @@
             "price": 459,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 6374,
+            "sales": 6396,
             "refunds": 0
           },
           {
@@ -44,7 +44,7 @@
             "price": 485,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 2534,
+            "sales": 2535,
             "refunds": 0
           },
           {
@@ -52,15 +52,15 @@
             "price": 489,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 7931,
+            "sales": 7942,
             "refunds": 0
           },
           {
             "id": 3681755,
-            "price": 509,
+            "price": 503,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 1185,
+            "sales": 1186,
             "refunds": 0
           }
         ]
@@ -84,7 +84,7 @@
             "price": 689,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 6374,
+            "sales": 6396,
             "refunds": 0
           },
           {
@@ -92,7 +92,7 @@
             "price": 759,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 7931,
+            "sales": 7942,
             "refunds": 0
           }
         ]
@@ -134,10 +134,10 @@
         "currency": "KZT"
       },
       "rub": {
-        "price": 2632,
-        "oldPrice": 4618
+        "price": 2595,
+        "oldPrice": 4553
       },
-      "rate": 0.181333
+      "rate": 0.178791
     },
     "re-requiem-deluxe": {
       "store": "steam",
@@ -149,10 +149,10 @@
         "currency": "KZT"
       },
       "rub": {
-        "price": 5277,
+        "price": 5203,
         "oldPrice": null
       },
-      "rate": 0.181333
+      "rate": 0.178791
     },
     "re4-remake": {
       "store": "steam",
@@ -164,10 +164,10 @@
         "currency": "KZT"
       },
       "rub": {
-        "price": 660,
-        "oldPrice": 2638
+        "price": 650,
+        "oldPrice": 2601
       },
-      "rate": 0.181333
+      "rate": 0.178791
     },
     "re4-remake-gold": {
       "store": "steam",
@@ -179,10 +179,10 @@
         "currency": "KZT"
       },
       "rub": {
-        "price": 989,
-        "oldPrice": 3298
+        "price": 975,
+        "oldPrice": 3252
       },
-      "rate": 0.181333
+      "rate": 0.178791
     },
     "re3-remake": {
       "store": "steam",
@@ -194,10 +194,10 @@
         "currency": "KZT"
       },
       "rub": {
-        "price": 527,
-        "oldPrice": 2638
+        "price": 520,
+        "oldPrice": 2601
       },
-      "rate": 0.181333
+      "rate": 0.178791
     },
     "re2-remake": {
       "store": "steam",
@@ -209,10 +209,10 @@
         "currency": "KZT"
       },
       "rub": {
-        "price": 527,
-        "oldPrice": 2638
+        "price": 520,
+        "oldPrice": 2601
       },
-      "rate": 0.181333
+      "rate": 0.178791
     },
     "re2-remake-deluxe": {
       "store": "steam",
@@ -224,10 +224,10 @@
         "currency": "KZT"
       },
       "rub": {
-        "price": 660,
-        "oldPrice": 3298
+        "price": 650,
+        "oldPrice": 3252
       },
-      "rate": 0.181333
+      "rate": 0.178791
     }
   }
 }
