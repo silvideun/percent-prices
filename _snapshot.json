@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:38:16.777Z",
+  "updatedAt": "2026-12-12T18:17:32.183Z",
   "source": "feed",
   "prices": {
     "re-requiem": {
@@ -20,7 +20,7 @@
     },
     "re4-remake": {
       "zaka-zaka": {
-        "price": 589,
+        "price": 549,
         "oldPrice": 5399,
         "base": "rrp",
         "currency": "RUB"
@@ -36,7 +36,7 @@
             "price": 479,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 6455,
+            "sales": 6474,
             "refunds": 0
           },
           {
@@ -44,12 +44,12 @@
             "price": 489,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 7952,
+            "sales": 7964,
             "refunds": 0
           },
           {
             "id": 3681755,
-            "price": 501,
+            "price": 500,
             "oldPrice": null,
             "delivery": "key",
             "sales": 1186,
@@ -57,7 +57,7 @@
           },
           {
             "id": 4424828,
-            "price": 542,
+            "price": 543,
             "oldPrice": null,
             "delivery": "key",
             "sales": 2535,
@@ -68,7 +68,7 @@
     },
     "re4-remake-gold": {
       "zaka-zaka": {
-        "price": 889,
+        "price": 789,
         "oldPrice": 4999,
         "base": "rrp",
         "currency": "RUB"
@@ -84,7 +84,7 @@
             "price": 709,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 6455,
+            "sales": 6474,
             "refunds": 0
           },
           {
@@ -92,7 +92,7 @@
             "price": 759,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 7952,
+            "sales": 7964,
             "refunds": 0
           }
         ]
