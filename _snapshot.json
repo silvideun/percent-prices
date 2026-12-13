@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:17:32.183Z",
+  "updatedAt": "2026-12-13T17:48:47.632Z",
   "source": "feed",
   "prices": {
     "re-requiem": {
@@ -26,41 +26,41 @@
         "currency": "RUB"
       },
       "plati": {
-        "price": 479,
+        "price": 493,
         "oldPrice": null,
         "base": "rrp",
         "currency": "RUB",
         "lots": [
           {
-            "id": 5606433,
-            "price": 479,
+            "id": 3681755,
+            "price": 493,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 6474,
+            "sales": 1189,
             "refunds": 0
           },
           {
             "id": 3652858,
-            "price": 489,
+            "price": 499,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 7964,
-            "refunds": 0
-          },
-          {
-            "id": 3681755,
-            "price": 500,
-            "oldPrice": null,
-            "delivery": "key",
-            "sales": 1186,
+            "sales": 7967,
             "refunds": 0
           },
           {
             "id": 4424828,
-            "price": 543,
+            "price": 546,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 2535,
+            "sales": 2536,
+            "refunds": 0
+          },
+          {
+            "id": 5606433,
+            "price": 549,
+            "oldPrice": null,
+            "delivery": "key",
+            "sales": 6492,
             "refunds": 0
           }
         ]
@@ -74,25 +74,25 @@
         "currency": "RUB"
       },
       "plati": {
-        "price": 709,
+        "price": 769,
         "oldPrice": null,
         "base": "rrp",
         "currency": "RUB",
         "lots": [
           {
-            "id": 5606433,
-            "price": 709,
+            "id": 3652858,
+            "price": 769,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 6474,
+            "sales": 7967,
             "refunds": 0
           },
           {
-            "id": 3652858,
-            "price": 759,
+            "id": 5606433,
+            "price": 779,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 7964,
+            "sales": 6492,
             "refunds": 0
           }
         ]
