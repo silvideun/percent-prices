@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T17:48:47.632Z",
+  "updatedAt": "2026-12-14T19:21:10.294Z",
   "source": "feed",
   "prices": {
     "re-requiem": {
@@ -26,17 +26,17 @@
         "currency": "RUB"
       },
       "plati": {
-        "price": 493,
+        "price": 459,
         "oldPrice": null,
         "base": "rrp",
         "currency": "RUB",
         "lots": [
           {
-            "id": 3681755,
-            "price": 493,
+            "id": 5606433,
+            "price": 459,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 1189,
+            "sales": 6512,
             "refunds": 0
           },
           {
@@ -44,23 +44,15 @@
             "price": 499,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 7967,
+            "sales": 7978,
             "refunds": 0
           },
           {
             "id": 4424828,
-            "price": 546,
+            "price": 544,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 2536,
-            "refunds": 0
-          },
-          {
-            "id": 5606433,
-            "price": 549,
-            "oldPrice": null,
-            "delivery": "key",
-            "sales": 6492,
+            "sales": 2538,
             "refunds": 0
           }
         ]
@@ -74,25 +66,25 @@
         "currency": "RUB"
       },
       "plati": {
-        "price": 769,
+        "price": 689,
         "oldPrice": null,
         "base": "rrp",
         "currency": "RUB",
         "lots": [
           {
+            "id": 5606433,
+            "price": 689,
+            "oldPrice": null,
+            "delivery": "key",
+            "sales": 6512,
+            "refunds": 0
+          },
+          {
             "id": 3652858,
             "price": 769,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 7967,
-            "refunds": 0
-          },
-          {
-            "id": 5606433,
-            "price": 779,
-            "oldPrice": null,
-            "delivery": "key",
-            "sales": 6492,
+            "sales": 7978,
             "refunds": 0
           }
         ]
@@ -134,10 +126,10 @@
         "currency": "KZT"
       },
       "rub": {
-        "price": 2576,
-        "oldPrice": 4520
+        "price": 2582,
+        "oldPrice": 4530
       },
-      "rate": 0.177505
+      "rate": 0.177874
     },
     "re-requiem-deluxe": {
       "store": "steam",
@@ -149,10 +141,10 @@
         "currency": "KZT"
       },
       "rub": {
-        "price": 5165,
+        "price": 5176,
         "oldPrice": null
       },
-      "rate": 0.177505
+      "rate": 0.177874
     },
     "re4-remake": {
       "store": "steam",
@@ -164,10 +156,10 @@
         "currency": "KZT"
       },
       "rub": {
-        "price": 646,
-        "oldPrice": 2583
+        "price": 647,
+        "oldPrice": 2588
       },
-      "rate": 0.177505
+      "rate": 0.177874
     },
     "re4-remake-gold": {
       "store": "steam",
@@ -179,10 +171,10 @@
         "currency": "KZT"
       },
       "rub": {
-        "price": 968,
-        "oldPrice": 3228
+        "price": 970,
+        "oldPrice": 3235
       },
-      "rate": 0.177505
+      "rate": 0.177874
     },
     "re3-remake": {
       "store": "steam",
@@ -194,10 +186,10 @@
         "currency": "KZT"
       },
       "rub": {
-        "price": 516,
-        "oldPrice": 2583
+        "price": 517,
+        "oldPrice": 2588
       },
-      "rate": 0.177505
+      "rate": 0.177874
     },
     "re2-remake": {
       "store": "steam",
@@ -209,10 +201,10 @@
         "currency": "KZT"
       },
       "rub": {
-        "price": 516,
-        "oldPrice": 2583
+        "price": 517,
+        "oldPrice": 2588
       },
-      "rate": 0.177505
+      "rate": 0.177874
     },
     "re2-remake-deluxe": {
       "store": "steam",
@@ -224,10 +216,10 @@
         "currency": "KZT"
       },
       "rub": {
-        "price": 646,
-        "oldPrice": 3228
+        "price": 647,
+        "oldPrice": 3235
       },
-      "rate": 0.177505
+      "rate": 0.177874
     }
   }
 }
