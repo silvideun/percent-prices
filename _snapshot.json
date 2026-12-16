@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:10:47.204Z",
+  "updatedAt": "2026-12-16T14:26:13.968Z",
   "source": "feed",
   "prices": {
     "re-requiem": {
@@ -36,7 +36,7 @@
             "price": 459,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 6541,
+            "sales": 6548,
             "refunds": 0
           },
           {
@@ -44,7 +44,7 @@
             "price": 489,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 7986,
+            "sales": 7990,
             "refunds": 0
           },
           {
@@ -76,7 +76,7 @@
             "price": 689,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 6541,
+            "sales": 6548,
             "refunds": 0
           },
           {
@@ -84,7 +84,7 @@
             "price": 759,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 7986,
+            "sales": 7990,
             "refunds": 0
           }
         ]
