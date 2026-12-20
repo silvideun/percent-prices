@@ -1,19 +1,11 @@
 {
-  "updatedAt": "2026-12-19T09:15:48.448Z",
+  "updatedAt": "2026-12-20T09:25:42.684Z",
   "source": "feed",
   "prices": {
     "re-requiem": {
       "zaka-zaka": {
         "price": 2489,
         "oldPrice": 4999,
-        "base": "rrp",
-        "currency": "RUB"
-      }
-    },
-    "re-requiem-deluxe": {
-      "zaka-zaka": {
-        "price": 2695,
-        "oldPrice": 5599,
         "base": "rrp",
         "currency": "RUB"
       }
@@ -26,17 +18,17 @@
         "currency": "RUB"
       },
       "plati": {
-        "price": 479,
+        "price": 499,
         "oldPrice": null,
         "base": "rrp",
         "currency": "RUB",
         "lots": [
           {
-            "id": 5606433,
-            "price": 479,
+            "id": 4424828,
+            "price": 499,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 6616,
+            "sales": 2541,
             "refunds": 0
           },
           {
@@ -44,47 +36,7 @@
             "price": 499,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 8034,
-            "refunds": 0
-          },
-          {
-            "id": 4424828,
-            "price": 500,
-            "oldPrice": null,
-            "delivery": "key",
-            "sales": 2540,
-            "refunds": 0
-          }
-        ]
-      }
-    },
-    "re4-remake-gold": {
-      "zaka-zaka": {
-        "price": 789,
-        "oldPrice": 4999,
-        "base": "rrp",
-        "currency": "RUB"
-      },
-      "plati": {
-        "price": 709,
-        "oldPrice": null,
-        "base": "rrp",
-        "currency": "RUB",
-        "lots": [
-          {
-            "id": 5606433,
-            "price": 709,
-            "oldPrice": null,
-            "delivery": "key",
-            "sales": 6616,
-            "refunds": 0
-          },
-          {
-            "id": 3652858,
-            "price": 769,
-            "oldPrice": null,
-            "delivery": "key",
-            "sales": 8034,
+            "sales": 8054,
             "refunds": 0
           }
         ]
