@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:37:54.560Z",
+  "updatedAt": "2026-12-26T10:03:57.185Z",
   "source": "feed",
   "prices": {
     "re-requiem": {
@@ -26,17 +26,25 @@
         "currency": "RUB"
       },
       "plati": {
-        "price": 499,
+        "price": 504,
         "oldPrice": null,
         "base": "rrp",
         "currency": "RUB",
         "lots": [
           {
-            "id": 5606433,
-            "price": 499,
+            "id": 4424828,
+            "price": 504,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 6695,
+            "sales": 2561,
+            "refunds": 0
+          },
+          {
+            "id": 5606433,
+            "price": 529,
+            "oldPrice": null,
+            "delivery": "key",
+            "sales": 6712,
             "refunds": 0
           },
           {
@@ -44,7 +52,7 @@
             "price": 549,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 8122,
+            "sales": 8132,
             "refunds": 0
           }
         ]
@@ -58,17 +66,25 @@
         "currency": "RUB"
       },
       "plati": {
-        "price": 849,
+        "price": 734,
         "oldPrice": null,
         "base": "rrp",
         "currency": "RUB",
         "lots": [
           {
-            "id": 5606433,
-            "price": 849,
+            "id": 4424828,
+            "price": 734,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 6695,
+            "sales": 2561,
+            "refunds": 0
+          },
+          {
+            "id": 5606433,
+            "price": 879,
+            "oldPrice": null,
+            "delivery": "key",
+            "sales": 6712,
             "refunds": 0
           },
           {
@@ -76,7 +92,7 @@
             "price": 899,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 8122,
+            "sales": 8132,
             "refunds": 0
           }
         ]
@@ -118,10 +134,10 @@
         "currency": "KZT"
       },
       "rub": {
-        "price": 2580,
-        "oldPrice": 4526
+        "price": 2589,
+        "oldPrice": 4542
       },
-      "rate": 0.177719
+      "rate": 0.178351
     },
     "re-requiem-deluxe": {
       "store": "steam",
@@ -137,10 +153,10 @@
         "currency": "KZT"
       },
       "rub": {
-        "price": 646,
-        "oldPrice": 2586
+        "price": 649,
+        "oldPrice": 2595
       },
-      "rate": 0.177719
+      "rate": 0.178351
     },
     "re4-remake-gold": {
       "store": "steam",
@@ -152,10 +168,10 @@
         "currency": "KZT"
       },
       "rub": {
-        "price": 970,
-        "oldPrice": 3232
+        "price": 973,
+        "oldPrice": 3244
       },
-      "rate": 0.177719
+      "rate": 0.178351
     },
     "re3-remake": {
       "store": "steam",
@@ -167,10 +183,10 @@
         "currency": "KZT"
       },
       "rub": {
-        "price": 517,
-        "oldPrice": 2586
+        "price": 519,
+        "oldPrice": 2595
       },
-      "rate": 0.177719
+      "rate": 0.178351
     },
     "re2-remake": {
       "store": "steam",
@@ -182,10 +198,10 @@
         "currency": "KZT"
       },
       "rub": {
-        "price": 517,
-        "oldPrice": 2586
+        "price": 519,
+        "oldPrice": 2595
       },
-      "rate": 0.177719
+      "rate": 0.178351
     },
     "re2-remake-deluxe": {
       "store": "steam",
@@ -197,10 +213,10 @@
         "currency": "KZT"
       },
       "rub": {
-        "price": 646,
-        "oldPrice": 3232
+        "price": 649,
+        "oldPrice": 3244
       },
-      "rate": 0.177719
+      "rate": 0.178351
     }
   }
 }
