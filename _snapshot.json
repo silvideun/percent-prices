@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:59:27.591Z",
+  "updatedAt": "2027-01-01T11:08:45.442Z",
   "source": "feed",
   "prices": {
     "re-requiem": {
@@ -26,25 +26,25 @@
         "currency": "RUB"
       },
       "plati": {
-        "price": 479,
+        "price": 499,
         "oldPrice": null,
         "base": "rrp",
         "currency": "RUB",
         "lots": [
           {
-            "id": 5606433,
-            "price": 479,
-            "oldPrice": null,
-            "delivery": "key",
-            "sales": 6867,
-            "refunds": 0
-          },
-          {
             "id": 4424828,
             "price": 499,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 2600,
+            "sales": 2608,
+            "refunds": 0
+          },
+          {
+            "id": 5606433,
+            "price": 499,
+            "oldPrice": null,
+            "delivery": "key",
+            "sales": 6912,
             "refunds": 0
           },
           {
@@ -52,7 +52,7 @@
             "price": 529,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 8197,
+            "sales": 8221,
             "refunds": 0
           }
         ]
@@ -76,15 +76,15 @@
             "price": 729,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 2600,
+            "sales": 2608,
             "refunds": 0
           },
           {
             "id": 5606433,
-            "price": 829,
+            "price": 849,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 6867,
+            "sales": 6912,
             "refunds": 0
           },
           {
@@ -92,7 +92,7 @@
             "price": 879,
             "oldPrice": null,
             "delivery": "key",
-            "sales": 8197,
+            "sales": 8221,
             "refunds": 0
           }
         ]
